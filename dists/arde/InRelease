@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: Phynics
 Label: ARDE OS
 Codename: arde
-Date: Sat, 05 Dec 2026 19:50:58 UTC
+Date: Sat, 05 Dec 2026 19:51:22 UTC
 Architectures: amd64
 Components: main
 Description: ARDE OS updates from Phynics LLC
@@ -22,8 +22,8 @@ SHA256:
  b975dbb535da039cafef513bb481388ba0e28a3282016b8a3fa7c8921b5a2aa4 113 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQShlNzUFDNVV0hueQG8KeFVtj/WlgUCaxRrIgAKCRC8KeFVtj/W
-lh5QAP4yCzfnhmUyzGZ8Xg+mI9a8OkDvVIdhz6jRAPtsfdhVPAEAuPuCHpsTa4ew
-awbo8YyE/OANnOCmUaNGCY1uiH/t/Qg=
-=q3Pz
+iHUEARYKAB0WIQShlNzUFDNVV0hueQG8KeFVtj/WlgUCaxRrOgAKCRC8KeFVtj/W
+ljA/AQCg3nIesGNYAp2FUjoQZxEa6Whsp5IOEiRL/6GbX/vOmAEAxFSmkE0NORQw
+IEZ1U+9s3hdxfPJuQmafx3kLicyc0wU=
+=Rn50
 -----END PGP SIGNATURE-----
