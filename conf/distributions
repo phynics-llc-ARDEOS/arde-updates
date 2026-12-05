@@ -1,0 +1,7 @@
+Origin: Phynics
+Label: ARDE OS
+Codename: arde
+Architectures: amd64
+Components: main
+Description: ARDE OS updates from Phynics LLC
+SignWith: A194DCD414335557486E7901BC29E155B63FD696

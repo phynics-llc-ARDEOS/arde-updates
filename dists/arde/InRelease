@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Phynics
+Label: ARDE OS
+Codename: arde
+Date: Sat, 05 Dec 2026 19:50:58 UTC
+Architectures: amd64
+Components: main
+Description: ARDE OS updates from Phynics LLC
+MD5Sum:
+ 9cbf667570f522784e60a956b9758d8e 1476 main/binary-amd64/Packages
+ 8542f041a6bb60c2551a683506945f57 837 main/binary-amd64/Packages.gz
+ 67901b595fa89efd0ce2f1ed6e09b718 113 main/binary-amd64/Release
+SHA1:
+ 22076bd814d15b06c71647685b770a541a95686c 1476 main/binary-amd64/Packages
+ 2f7f8276017100221e7112efb108d6426636d058 837 main/binary-amd64/Packages.gz
+ 7ef8914a194dc2d9df1e57df38473007808c5139 113 main/binary-amd64/Release
+SHA256:
+ 181f8794acd028009f848410a26f93eaa766550ed6291444d2ec1e5048da017a 1476 main/binary-amd64/Packages
+ a47736fa30da5e430d8b2b4449436ccdff2e41dad7ec5c1cd44fa46aff8e8a6c 837 main/binary-amd64/Packages.gz
+ b975dbb535da039cafef513bb481388ba0e28a3282016b8a3fa7c8921b5a2aa4 113 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQShlNzUFDNVV0hueQG8KeFVtj/WlgUCaxRrIgAKCRC8KeFVtj/W
+lh5QAP4yCzfnhmUyzGZ8Xg+mI9a8OkDvVIdhz6jRAPtsfdhVPAEAuPuCHpsTa4ew
+awbo8YyE/OANnOCmUaNGCY1uiH/t/Qg=
+=q3Pz
+-----END PGP SIGNATURE-----
