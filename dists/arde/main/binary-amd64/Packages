@@ -1,5 +1,5 @@
 Package: arde-os
-Version: 0.9.10
+Version: 0.9.11
 Architecture: amd64
 Maintainer: Phynics LLC <arde@phynics.invalid>
 Installed-Size: 2949
@@ -9,11 +9,11 @@ Suggests: gamescope, steam-installer, kdeconnect
 Homepage: https://github.com/phynics-llc-ARDEOS/arde-os
 Priority: optional
 Section: misc
-Filename: pool/main/a/arde-os/arde-os_0.9.10_amd64.deb
-Size: 1837316
-SHA256: bd6ac079287710a3830ab8ad7471e29fed553845e14995fb5535a0f1ec2dce23
-SHA1: a7ecdd87abc4f7a5673c6f492d7579c1b2fd212b
-MD5sum: cb6e6ccd3aa5ebd00878612e3c1fab02
+Filename: pool/main/a/arde-os/arde-os_0.9.11_amd64.deb
+Size: 1837432
+SHA256: baa54c1ff9398448a853b6d088b1b7b1e70bd81ea9e5c579f4f1b08a95fd9ab5
+SHA1: 644cbef1c9d47dca828669b2417ca55bb3996592
+MD5sum: 7c0bc9bbb42fcd42b3e12313a477058c
 Description: A.R.D.E. OS desktop shell by Phynics
  A Wayland compositor and desktop shell built with Qt: taskbar, launcher with
  search, workspaces, snapping layouts, screen sharing, lock screen, privacy and
