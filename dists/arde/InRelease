@@ -4,26 +4,26 @@ Hash: SHA512
 Origin: Phynics
 Label: ARDE OS
 Codename: arde
-Date: Mon, 07 Dec 2026 00:46:25 UTC
+Date: Fri, 11 Dec 2026 23:20:29 UTC
 Architectures: amd64
 Components: main
 Description: ARDE OS updates from Phynics LLC
 MD5Sum:
- 6ef28105cfbe8e7be720071f21d73271 1478 main/binary-amd64/Packages
- 6fe2751ea3f6be298fe4a63d565ddb59 839 main/binary-amd64/Packages.gz
+ b8eab8f629324946c0e48bc8f1db0adb 2093 main/binary-amd64/Packages
+ 62afe932ec9a00bf4e23a8084c470949 1092 main/binary-amd64/Packages.gz
  67901b595fa89efd0ce2f1ed6e09b718 113 main/binary-amd64/Release
 SHA1:
- 90e1122d8345487ed79767515a93be86c09b5651 1478 main/binary-amd64/Packages
- 90012baf7f5ccdbd86cfd0239c91607cc9298078 839 main/binary-amd64/Packages.gz
+ 8427ac86ae90044581705c84217f0b0f01027641 2093 main/binary-amd64/Packages
+ 37a12d88932dfa93a8b07933b9e434bfdaf945df 1092 main/binary-amd64/Packages.gz
  7ef8914a194dc2d9df1e57df38473007808c5139 113 main/binary-amd64/Release
 SHA256:
- de64718cd1d9de8d2590cdd71daf15ca0bb91f79df39e9cb491e14fd90173113 1478 main/binary-amd64/Packages
- f4f21cc036fa79f7dff0b111ee9228aed4d97532d3034ebe558f0fb1d83a50df 839 main/binary-amd64/Packages.gz
+ 5da56fdebab4faaa8d84e5ba16ea9d16a616a2a6535d0d6d55a7330799d3ce0c 2093 main/binary-amd64/Packages
+ def7952c1fd045824b8a954f30cae8759c013548b48ade751b08bcce5cf38329 1092 main/binary-amd64/Packages.gz
  b975dbb535da039cafef513bb481388ba0e28a3282016b8a3fa7c8921b5a2aa4 113 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQShlNzUFDNVV0hueQG8KeFVtj/WlgUCaxYB4QAKCRC8KeFVtj/W
-luRqAP4xEt7qUsjlokQNo20HMVIN4Wxyh6xRCL8CM6csg8Y80AEAsPjKW7kdRO49
-0uhk/sjLHBNc84JN242l6fwESHNT3Qw=
-=k17p
+iHUEARYKAB0WIQShlNzUFDNVV0hueQG8KeFVtj/WlgUCaxyFPQAKCRC8KeFVtj/W
+lngxAQDlSxM2VIetPHZGEZi6VMAnuz5guDnBWD/0zOUzEdJ23AD/bSPZOEiHO+4+
+Fj/Md7O58z77I5qY74ZRo214+o3afAk=
+=bAHg
 -----END PGP SIGNATURE-----

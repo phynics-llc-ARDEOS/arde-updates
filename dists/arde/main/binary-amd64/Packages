@@ -1,20 +1,20 @@
 Package: arde-os
-Version: 0.9.13
+Version: 0.9.15
 Architecture: amd64
 Maintainer: Phynics LLC <arde@phynics.invalid>
-Installed-Size: 2952
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 1.0.4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 11), libwayland-server0 (>= 1.11.91), qt6-wayland, qml6-module-qtwayland-compositor, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qt6-image-formats-plugins, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils
-Recommends: pipewire, pipewire-pulse, wireplumber, network-manager, power-profiles-daemon, upower, bluez, packagekit, greetd, flatpak
+Installed-Size: 14902
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 1.0.4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libstdc++6 (>= 11), libwayland-server0 (>= 1.11.91), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2), qt6-wayland, qml6-module-qtwayland-compositor, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qt6-image-formats-plugins, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils
+Recommends: pipewire, pipewire-pulse, wireplumber, network-manager, power-profiles-daemon, upower, bluez, packagekit, greetd, flatpak, ufw, qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin, qml6-module-qtquick-layouts, qml6-module-qt-labs-folderlistmodel, network-manager-openvpn, wireguard-tools, dnsmasq-base, cups, cups-browsed, avahi-daemon, ipp-usb, sane-utils, sane-airscan, exfatprogs, e2fsprogs, dosfstools, udisks2, timeshift, libglib2.0-bin, qml6-module-qtmultimedia, qpdfview, qpdfview-pdf-poppler-plugin, kimageformat6-plugins, libarchive-tools, tesseract-ocr, tesseract-ocr-eng, fonts-noto-color-emoji, fonts-dejavu-core
 Suggests: gamescope, steam-installer, kdeconnect
 Homepage: https://github.com/phynics-llc-ARDEOS/arde-os
 Priority: optional
 Section: misc
-Filename: pool/main/a/arde-os/arde-os_0.9.13_amd64.deb
-Size: 1838344
-SHA256: a7359dae8595800fab32d9cd57b9ed91a94cb1e415ddae002d9522b1cd442155
-SHA1: 409cae4c349696dff753942e5f361df7e8665374
-MD5sum: a29b36bcf695a7f9e2f62691081bcb58
-Description: A.R.D.E. OS desktop shell by Phynics
+Filename: pool/main/a/arde-os/arde-os_0.9.15_amd64.deb
+Size: 3143544
+SHA256: 9c1f005a2e7990e74551eee6ad0c4ad645c277e8dbe887cca1e0c7aa2a592f5c
+SHA1: f2de3b8115f0126de320e73d934524449188bcf6
+MD5sum: a3dc1df13d23291c43738d1e0c56f49c
+Description: ARDE OS desktop shell by Phynics
  A Wayland compositor and desktop shell built with Qt: taskbar, launcher with
  search, workspaces, snapping layouts, screen sharing, lock screen, privacy and
  update controls, and a game mode. No telemetry, no account, no ads.
