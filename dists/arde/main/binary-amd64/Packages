@@ -1,19 +1,19 @@
 Package: arde-os
-Version: 0.9.20.1
+Version: 0.9.21
 Architecture: amd64
 Maintainer: Phynics LLC <arde@phynics.invalid>
-Installed-Size: 20298
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.0), libglib2.0-0t64 (>= 2.28.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 1.0.4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6pdf6 (>= 6.6.0), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libqt6webchannel6 (>= 6.6.0), libqt6webenginecore6 (>= 6.8.2), libqt6webenginecore6-bin (>= 6.8.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqtermwidget6-2 (>= 2.1.0), libsecret-1-0 (>= 0.19.1), libstdc++6 (>= 14), libwayland-server0 (>= 1.11.91), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2), dconf-gsettings-backend | gsettings-backend, qt6-wayland, qml6-module-qtwayland-compositor, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qt6-image-formats-plugins, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils, xdg-user-dirs, plymouth-label, libqt6core6, libqt6waylandclient6, qt6-svg-plugins, libheif1, kimageformat6-plugins, pci.ids
-Recommends: pipewire, pipewire-pulse, wireplumber, network-manager, power-profiles-daemon, upower, bluez, packagekit, greetd, flatpak, ufw, qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin, qml6-module-qtquick-layouts, qml6-module-qt-labs-folderlistmodel, network-manager-openvpn, wireguard-tools, dnsmasq-base, cups, cups-browsed, avahi-daemon, ipp-usb, sane-utils, sane-airscan, exfatprogs, e2fsprogs, dosfstools, udisks2, timeshift, libglib2.0-bin, qml6-module-qtmultimedia, qpdfview, qpdfview-pdf-poppler-plugin, libheif-examples, libheif-plugin-libde265, libarchive-tools, gvfs-backends, gvfs-fuse, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-vaapi, tesseract-ocr, tesseract-ocr-eng, fonts-noto-color-emoji, fonts-dejavu-core, systemd-timesyncd, xwayland, libxcb-cursor0, qt6ct, papirus-icon-theme, gnome-keyring, libpam-gnome-keyring, steam-devices, zsh, zsh-syntax-highlighting, zsh-autosuggestions, starship, fonts-jetbrains-mono
+Installed-Size: 20470
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.0), libglib2.0-0t64 (>= 2.28.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 1.0.4), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.8.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6network6 (>= 6.7.2), libqt6pdf6 (>= 6.6.0), libqt6printsupport6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6svgwidgets6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libqt6webchannel6 (>= 6.6.0), libqt6webenginecore6 (>= 6.8.2), libqt6webenginecore6-bin (>= 6.8.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqtermwidget6-2 (>= 2.1.0), libsecret-1-0 (>= 0.19.1), libstdc++6 (>= 14), libwayland-server0 (>= 1.11.91), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2), dconf-gsettings-backend | gsettings-backend, qt6-wayland, qml6-module-qtwayland-compositor, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-shapes, qml6-module-qtqml-workerscript, qml6-module-qtqml-models, qt6-image-formats-plugins, xdg-desktop-portal, xdg-desktop-portal-gtk, xdg-utils, xdg-user-dirs, plymouth-label, libqt6core6, libqt6waylandclient6, qt6-svg-plugins, libheif1, kimageformat6-plugins, pci.ids, libheif-examples, libheif-plugin-libde265, libinput10
+Recommends: pipewire, pipewire-pulse, wireplumber, network-manager, power-profiles-daemon, upower, bluez, packagekit, greetd, flatpak, ufw, qml6-module-qtquick-virtualkeyboard, qt6-virtualkeyboard-plugin, qml6-module-qtquick-layouts, qml6-module-qt-labs-folderlistmodel, network-manager-openvpn, wireguard-tools, dnsmasq-base, cups, cups-browsed, avahi-daemon, ipp-usb, sane-utils, sane-airscan, exfatprogs, e2fsprogs, dosfstools, udisks2, timeshift, libglib2.0-bin, qml6-module-qtmultimedia, qpdfview, qpdfview-pdf-poppler-plugin, libarchive-tools, gvfs-backends, gvfs-fuse, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav, gstreamer1.0-vaapi, tesseract-ocr, tesseract-ocr-eng, fonts-noto-color-emoji, fonts-dejavu-core, systemd-timesyncd, xwayland, libxcb-cursor0, qt6ct, papirus-icon-theme, gnome-keyring, libpam-gnome-keyring, steam-devices, zsh, zsh-syntax-highlighting, zsh-autosuggestions, starship, fonts-jetbrains-mono
 Suggests: gamescope, steam-installer, kdeconnect
 Homepage: https://github.com/phynics-llc-ARDEOS/arde-os
 Priority: optional
 Section: misc
-Filename: pool/main/a/arde-os/arde-os_0.9.20.1_amd64.deb
-Size: 5638368
-SHA256: 282b1138fc6d6ffa0fddfeddeafb1f33967611fbb46301f51c0b1327a0a4eb0a
-SHA1: cec8bed39a38a51c93fde03549e2fe5a48d06870
-MD5sum: b16b4cc4a08b46e46fe6bd8551beab75
+Filename: pool/main/a/arde-os/arde-os_0.9.21_amd64.deb
+Size: 5667464
+SHA256: f705f16541e10e087d808fb04f4b2d263862a112a484a4d15b1e76886765faf6
+SHA1: bc8607decae952a475680a7bc5523b28d36a05ed
+MD5sum: 9bf859fce1c5c5e79ac17e535e3f80ef
 Description: ARDE OS desktop shell by Phynics
  A Wayland compositor and desktop shell built with Qt: taskbar, launcher with
  search, workspaces, snapping layouts, screen sharing, lock screen, privacy and

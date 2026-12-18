@@ -1,19 +1,19 @@
 Origin: Phynics
 Label: ARDE OS
 Codename: arde
-Date: Thu, 17 Dec 2026 11:45:40 UTC
+Date: Fri, 18 Dec 2026 00:30:42 UTC
 Architectures: amd64
 Components: main
 Description: ARDE OS updates from Phynics LLC
 MD5Sum:
- b076e0571ce92b6ae1afcf4ea84a44d7 3092 main/binary-amd64/Packages
- 9128f21c4f99865c6b6f7e4491c5c7d9 1428 main/binary-amd64/Packages.gz
+ c668fb6a9a70d1784d88596b29e6c308 3100 main/binary-amd64/Packages
+ c67f6fc3f4642f9d9c522c32e621912a 1434 main/binary-amd64/Packages.gz
  67901b595fa89efd0ce2f1ed6e09b718 113 main/binary-amd64/Release
 SHA1:
- 4c030193a8f82cbee6c652c0f36ecb4f199c442d 3092 main/binary-amd64/Packages
- 88c87fc3b27d5c3d05b0e60bedd52c3819fc0e8a 1428 main/binary-amd64/Packages.gz
+ ff7a32338bbd7a96d1f37cc135b2f5715e6697cc 3100 main/binary-amd64/Packages
+ 85e16791543beae16931e0d644f72c2ce94c36a4 1434 main/binary-amd64/Packages.gz
  7ef8914a194dc2d9df1e57df38473007808c5139 113 main/binary-amd64/Release
 SHA256:
- 334a006e6b2f41fb6d82bf483f47e2e3484e77d06358f961aeb2fa71112f4dac 3092 main/binary-amd64/Packages
- 8d0a70af9416c303c468270ca5b0414a482b6c775200be39d5cfebc76526c16a 1428 main/binary-amd64/Packages.gz
+ 6499b4d7b5412db011cba8e194ecd0568a4b2e733dec38d377e557f563ce596d 3100 main/binary-amd64/Packages
+ 562650cc631e1fd9a21ecadc015fb200d793738c0e88e8027ff49452cffc9c59 1434 main/binary-amd64/Packages.gz
  b975dbb535da039cafef513bb481388ba0e28a3282016b8a3fa7c8921b5a2aa4 113 main/binary-amd64/Release
